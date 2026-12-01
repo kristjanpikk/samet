@@ -42,6 +42,10 @@
   width: 100%;
 }
 
+@utility nav-link {
+  @apply flex items-center px-4 py-3 hover:bg-brand hover:text-white lg:h-16 xl:px-6;
+}
+
 @layer base {
   body {
     background: white;
@@ -60,10 +64,6 @@
 }
 
 @layer components {
-  .nav-link {
-    @apply flex items-center px-4 py-3 hover:underline lg:h-16 xl:px-6;
-  }
-
   @media (width < 64rem) {
     .site-nav {
       position: absolute;
