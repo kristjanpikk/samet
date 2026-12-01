@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SAMET · Veebilehe struktuur</title>
+  <link rel="stylesheet" href="prototype.css">
+  <script defer src="prototype.js"></script>
+</head>
+<body>
+  <header>
+    <div class="shell">
+      <a class="brand" href="#/">SAMET</a>
+    </div>
+  </header>
+  <main class="shell split">
+    <nav id="tree" aria-labelledby="tree-title">
+      <h2 id="tree-title">Lehepuu</h2>
+      <ul></ul>
+    </nav>
+    <div class="detail">
+    <nav id="breadcrumbs" class="secondary" aria-label="Asukoht"></nav>
+    <h1 tabindex="-1"></h1>
+    <section aria-labelledby="outline-heading">
+      <h2 id="outline-heading">Sisu</h2>
+      <ol id="outline"></ol>
+    </section>
+    </div>
+  </main>
+</body>
+</html>
