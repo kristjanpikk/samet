@@ -87,7 +87,8 @@
     overflow: hidden;
   }
 
-  .image-panel > img {
+  .image-panel > img,
+  .image-panel > video {
     position: absolute;
     z-index: -2;
     inset: 0;
@@ -106,5 +107,128 @@
 
   .about-panel::before {
     background: linear-gradient(90deg, #18232ee8, #18232e78);
+  }
+
+  .news-controls:not([hidden]) {
+    display: flex;
+    gap: 0.5rem;
+  }
+
+  .news-controls button {
+    display: grid;
+    width: 2.75rem;
+    height: 2.75rem;
+    place-items: center;
+    border: 1px solid currentColor;
+    color: var(--color-brand);
+    cursor: pointer;
+    font-size: 1.375rem;
+  }
+
+  .news-controls button[aria-disabled="true"] {
+    opacity: 0.4;
+    cursor: default;
+  }
+
+  .news-controls button:not([aria-disabled="true"]):hover {
+    border-color: var(--color-brand);
+    background: var(--color-brand);
+    color: white;
+  }
+
+  .news-track {
+    --news-card-width: clamp(14rem, 68vw, 20rem);
+    --news-featured-width: clamp(16rem, 82vw, 25rem);
+    --news-image-height: clamp(9rem, 18vw, 17rem);
+    --news-featured-height: clamp(13rem, 27vw, 24rem);
+    display: grid;
+    gap: 3rem 1rem;
+    padding-inline: max(var(--spacing-gutter), calc((100% - var(--container-site)) / 2 + var(--spacing-gutter)));
+  }
+
+  .news-track[data-ready] {
+    display: flex;
+    overflow-x: auto;
+    padding-block: 0.25rem 0.5rem;
+    scrollbar-width: none;
+  }
+
+  .news-track[data-ready] .news-card {
+    display: grid;
+    grid-template-rows: var(--news-featured-height) auto;
+    align-content: start;
+    flex: none;
+    width: var(--news-card-width);
+    min-width: var(--news-card-width);
+  }
+
+  .news-track[data-ready] .news-card[data-featured] {
+    width: var(--news-featured-width);
+  }
+
+  .news-image {
+    position: relative;
+    overflow: hidden;
+    height: var(--news-image-height);
+    background: var(--color-sand);
+  }
+
+  .news-card[data-featured] .news-image {
+    height: var(--news-featured-height);
+  }
+
+  /* Keep the rail height stable while the image and its caption move. */
+  .news-track[data-ready] .news-caption {
+    width: var(--news-card-width);
+    transform: translateY(calc(var(--news-image-height) - var(--news-featured-height)));
+  }
+
+  .news-track[data-ready] .news-card[data-featured] .news-caption {
+    transform: none;
+  }
+
+  .news-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .news-image button {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    cursor: pointer;
+  }
+
+  .news-image button:focus-visible {
+    outline: 2px solid white;
+    outline-offset: -5px;
+    box-shadow: inset 0 0 0 6px var(--color-slate);
+  }
+
+  .news-card h3 {
+    overflow-wrap: anywhere;
+  }
+
+  @media (width >= 48rem) {
+    .news-track {
+      --news-card-width: clamp(15rem, 26vw, 25rem);
+      --news-featured-width: clamp(21rem, 40vw, 39rem);
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .news-track[data-ready] .news-card {
+      transition: width 400ms cubic-bezier(0.2, 0.8, 0, 1);
+    }
+
+    .news-track[data-ready] .news-image {
+      transition: height 400ms cubic-bezier(0.2, 0.8, 0, 1);
+    }
+
+    .news-track[data-ready] .news-caption {
+      transition: transform 400ms cubic-bezier(0.2, 0.8, 0, 1);
+    }
   }
 }

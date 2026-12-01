@@ -54,7 +54,7 @@
 
       <section class="full-bleed grid md:min-h-[clamp(35rem,46.25vw,56rem)] md:grid-cols-[43%_1fr]" aria-label="Tegevusvaldkonnad">
         <a id="ehitus" href="#" class="image-panel min-h-88 bg-slate p-gutter text-white hover:underline md:p-10">
-          <img src="./assets/home/construction.jpg" alt="" class="object-[50%_50%]" fetchpriority="high">
+          <video id="ehitus-video" src="./assets/home/construction-loop.mp4" poster="./assets/home/construction.jpg" preload="none" muted loop playsinline aria-hidden="true"></video>
           <h2 class="text-section">Ehitus</h2>
         </a>
         <a id="kinnisvaraarendus" href="#" class="grid text-white hover:underline md:grid-rows-[45fr_29fr]">
@@ -101,43 +101,101 @@
         </dl>
       </section>
 
-      <section id="uudised" class="site-container pt-8 pb-20 lg:pb-36" aria-labelledby="uudiste-pealkiri">
-        <div class="border-t border-slate pt-6">
-          <p class="font-display font-semibold text-slate uppercase">Uudised</p>
-          <div class="mt-10 flex flex-wrap items-end justify-between gap-5 md:mt-16">
-            <h2 id="uudiste-pealkiri" class="max-w-[40rem] text-section font-semibold">Värsked lood ehitusest ja kinnisvaraarendusest</h2>
-            <a class="text-brand underline-offset-4 hover:underline" href="#">Kõik uudised <span aria-hidden="true">↗</span></a>
+      <section id="uudised" class="pt-8 pb-20 lg:pb-36" aria-labelledby="uudiste-pealkiri">
+        <div class="site-container">
+          <div class="border-t border-slate pt-6">
+            <p class="font-display font-semibold text-slate uppercase">Uudised</p>
+            <div class="mt-10 flex flex-wrap items-end justify-between gap-5 md:mt-16">
+              <h2 id="uudiste-pealkiri" class="max-w-[40rem] text-section font-semibold">Värsked lood ehitusest ja kinnisvaraarendusest</h2>
+              <div class="flex flex-wrap items-center gap-x-6 gap-y-3">
+                <a class="text-brand underline-offset-4 hover:underline" href="#">Kõik uudised <span aria-hidden="true">↗</span></a>
+                <div id="news-controls" class="news-controls" role="group" aria-label="Uudiste sirvimine" hidden>
+                  <button type="button" aria-label="Eelmine uudis" aria-controls="news-track" aria-disabled="true">
+                    <span aria-hidden="true">←</span>
+                  </button>
+                  <button type="button" aria-label="Järgmine uudis" aria-controls="news-track">
+                    <span aria-hidden="true">→</span>
+                  </button>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
-        <div class="mt-9 grid gap-x-4 gap-y-12 md:mt-16 md:grid-cols-3 lg:grid-cols-[1.34fr_1fr_1fr]">
-          <article>
-            <img class="aspect-[1.45] w-full bg-sand object-cover" src="./assets/home/news.jpg" alt="" loading="lazy">
-            <div class="mt-6 md:mt-9">
+        <div id="news-track" class="news-track mt-9 md:mt-16">
+          <article class="news-card" data-featured>
+            <div class="news-image">
+              <img src="./assets/home/news.jpg" alt="" loading="lazy">
+              <button type="button" aria-labelledby="news-title-1" aria-pressed="true" hidden></button>
+            </div>
+            <div class="news-caption mt-6 md:mt-9">
               <p class="mb-3 text-xs text-brand uppercase">Ettevõttest / <time datetime="2026-12-01">01.12.2026</time></p>
               <h3 class="text-story font-semibold text-slate">
-                <a class="hover:underline" href="#">Pereettevõttest kinnisvaraarendajaks: SA.METi 35 aastat ja Maipargi plaanid <span class="text-brand" aria-hidden="true">↗</span></a>
+                <a id="news-title-1" class="hover:underline" href="#">Pereettevõttest kinnisvaraarendajaks: SA.METi 35 aastat ja Maipargi plaanid</a>
               </h3>
             </div>
           </article>
-          <article>
-            <img class="aspect-[1.45] w-full bg-sand object-cover lg:aspect-[1.25]" src="./assets/home/people.jpg" alt="" loading="lazy">
-            <div class="mt-6 md:mt-9">
+          <article class="news-card">
+            <div class="news-image">
+              <img src="./assets/home/people.jpg" alt="" loading="lazy">
+              <button type="button" aria-labelledby="news-title-2" aria-pressed="false" hidden></button>
+            </div>
+            <div class="news-caption mt-6 md:mt-9">
               <p class="mb-3 text-xs text-brand uppercase">Kinnisvaraarendus / <time datetime="2026-11-26">26.11.2026</time></p>
               <h3 class="text-story font-semibold text-slate">
-                <a class="hover:underline" href="#">Pärnu endine bussipargi ala saab nime, mis ei unusta bussiparki <span class="text-brand" aria-hidden="true">↗</span></a>
+                <a id="news-title-2" class="hover:underline" href="#">Pärnu endine bussipargi ala saab nime, mis ei unusta bussiparki</a>
               </h3>
             </div>
           </article>
-          <article>
-            <img class="aspect-[1.45] w-full bg-sand object-cover lg:aspect-[1.25]" src="./assets/home/development.jpg" alt="" loading="lazy">
-            <div class="mt-6 md:mt-9">
+          <article class="news-card">
+            <div class="news-image">
+              <img src="./assets/home/development.jpg" alt="" loading="lazy">
+              <button type="button" aria-labelledby="news-title-3" aria-pressed="false" hidden></button>
+            </div>
+            <div class="news-caption mt-6 md:mt-9">
               <p class="mb-3 text-xs text-brand uppercase">Kinnisvaraarendus / <time datetime="2026-11-20">20.11.2026</time></p>
               <h3 class="text-story font-semibold text-slate">
-                <a class="hover:underline" href="#">10 aastat uute kodude arendamist ja elukeskkondade loomist <span class="text-brand" aria-hidden="true">↗</span></a>
+                <a id="news-title-3" class="hover:underline" href="#">10 aastat uute kodude arendamist ja elukeskkondade loomist</a>
+              </h3>
+            </div>
+          </article>
+          <article class="news-card">
+            <div class="news-image">
+              <img src="./assets/home/construction.jpg" alt="" loading="lazy">
+              <button type="button" aria-labelledby="news-title-4" aria-pressed="false" hidden></button>
+            </div>
+            <div class="news-caption mt-6 md:mt-9">
+              <p class="mb-3 text-xs text-brand uppercase">Ehitus / <time datetime="2026-11-12">12.11.2026</time></p>
+              <h3 class="text-story font-semibold text-slate">
+                <a id="news-title-4" class="hover:underline" href="#">Kuidas sünnib ehitusprojekti ajakava?</a>
+              </h3>
+            </div>
+          </article>
+          <article class="news-card">
+            <div class="news-image">
+              <img src="./assets/home/about.jpg" alt="" loading="lazy">
+              <button type="button" aria-labelledby="news-title-5" aria-pressed="false" hidden></button>
+            </div>
+            <div class="news-caption mt-6 md:mt-9">
+              <p class="mb-3 text-xs text-brand uppercase">Ehitus / <time datetime="2026-11-05">05.11.2026</time></p>
+              <h3 class="text-story font-semibold text-slate">
+                <a id="news-title-5" class="hover:underline" href="#">Mida arvestada hoone tehnosüsteemide kavandamisel?</a>
+              </h3>
+            </div>
+          </article>
+          <article class="news-card">
+            <div class="news-image">
+              <img src="./assets/home/development.jpg" alt="" loading="lazy">
+              <button type="button" aria-labelledby="news-title-6" aria-pressed="false" hidden></button>
+            </div>
+            <div class="news-caption mt-6 md:mt-9">
+              <p class="mb-3 text-xs text-brand uppercase">Kinnisvaraarendus / <time datetime="2026-10-28">28.10.2026</time></p>
+              <h3 class="text-story font-semibold text-slate">
+                <a id="news-title-6" class="hover:underline" href="#">Mis teeb uuest elukeskkonnast hea kodukoha?</a>
               </h3>
             </div>
           </article>
         </div>
+        <p id="news-status" class="sr-only" aria-live="polite"></p>
       </section>
 
       <section id="ettevottest" class="full-bleed image-panel about-panel grid min-h-[min(35rem,85svh)] items-center bg-slate py-20 text-white">
