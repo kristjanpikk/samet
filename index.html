@@ -57,15 +57,22 @@
           <video id="ehitus-video" src="./assets/home/construction-loop.mp4" poster="./assets/home/construction.jpg" preload="none" muted loop playsinline aria-hidden="true"></video>
           <h2 class="text-section">Ehitus</h2>
         </a>
-        <a id="kinnisvaraarendus" href="#" class="grid text-white hover:underline md:grid-rows-[45fr_29fr]">
-          <div class="image-panel min-h-64 bg-slate p-gutter md:p-10 xl:px-12">
+        <div class="grid text-white md:grid-rows-[45fr_29fr]">
+          <a id="kinnisvaraarendus" href="#" class="image-panel block min-h-64 bg-slate p-gutter hover:underline md:p-10 xl:px-12">
             <img src="./assets/home/development.jpg" alt="">
             <h2 class="text-section">Kinnisvaraarendus</h2>
-          </div>
-          <div class="min-h-36 bg-brand p-gutter md:p-10 xl:px-12 xl:py-14" aria-hidden="true">
-            <span class="font-display text-section">Kinnisvaraarendus</span>
-          </div>
-        </a>
+          </a>
+          <ul class="grid grid-cols-2" aria-label="SAMET arvudes">
+            <li class="bg-brand p-gutter xl:px-[2.375rem] xl:pt-8">
+              <span class="block font-display text-[clamp(3.5rem,5vw,5rem)] leading-none font-semibold">465+</span>
+              <span class="mt-4 block sm:text-lead">edukat projekti</span>
+            </li>
+            <li class="bg-slate p-gutter xl:px-[2.375rem] xl:pt-8">
+              <span class="block font-display text-[clamp(3.5rem,5vw,5rem)] leading-none font-semibold">300+</span>
+              <span class="mt-4 block sm:text-lead">uut kodu</span>
+            </li>
+          </ul>
+        </div>
       </section>
 
       <section class="site-container pt-8 pb-20 lg:pb-32" aria-labelledby="tutvustus">
