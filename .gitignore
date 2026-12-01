@@ -2,3 +2,6 @@
 /*.pen
 /*.png
 /*.jpg
+/assets/pencil/
+/node_modules/
+/dist/

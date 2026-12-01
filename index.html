@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="et">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Ehitus, arendus ja tehnilised lahendused ühe usaldusväärse partneri käest.">
+    <title>SAMET — Loome keskkondi, mis kestavad</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script type="module" src="./main.js"></script>
+  </head>
+  <body id="avaleht">
+    <a class="sr-only focus:not-sr-only focus:absolute focus:z-10 focus:bg-white focus:p-4" href="#sisu">Liigu sisu juurde</a>
+
+    <header class="relative">
+      <div class="full-bleed flex h-16 items-center gap-2 pl-gutter sm:gap-6 xl:gap-[clamp(2rem,5.25vw,5.25rem)]">
+        <a class="shrink-0" href="#avaleht" aria-label="SAMETi avaleht">
+          <img class="w-[110px] sm:w-[132px]" src="./assets/samet-logo.svg" alt="" width="132" height="32">
+        </a>
+        <nav id="site-nav" class="site-nav items-stretch gap-px text-[0.9375rem] lg:flex lg:items-center" aria-label="Peamenüü">
+          <a class="nav-link bg-sand font-medium" href="#ehitus">Ehitus</a>
+          <a class="nav-link bg-sand font-medium" href="#kinnisvaraarendus">Kinnisvaraarendus</a>
+          <a class="nav-link" href="#">Projektid</a>
+          <span class="hidden h-4 w-px bg-ink/45 lg:block" aria-hidden="true"></span>
+          <a class="nav-link" href="#ettevottest">Ettevõttest</a>
+          <span class="hidden h-4 w-px bg-ink/45 lg:block" aria-hidden="true"></span>
+          <a class="nav-link" href="#">Meeskond</a>
+        </nav>
+        <div class="ml-auto flex h-full shrink-0 items-center gap-1 text-[0.9375rem] font-medium sm:gap-3 lg:gap-px">
+          <button type="button" class="cursor-pointer py-3 hover:underline lg:hidden" id="menu-button" aria-expanded="false" aria-controls="site-nav">Menüü</button>
+          <details id="language-switcher" class="group relative h-full">
+            <summary class="flex h-full min-w-10 cursor-pointer list-none items-center justify-center gap-1 px-1 hover:bg-sand focus-visible:-outline-offset-4 group-open:bg-sand sm:gap-2 sm:px-4 [&::-webkit-details-marker]:hidden" aria-label="Vali keel. Praegu eesti keel">
+              <svg class="hidden sm:block" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"/>
+                <ellipse cx="12" cy="12" rx="4" ry="9"/>
+                <path d="M3 12h18"/>
+              </svg>
+              ET
+            </summary>
+            <ul class="absolute top-full right-0 z-10 min-w-36 border border-sand bg-white p-1 shadow-md">
+              <li><span class="flex items-center justify-between gap-4 bg-sand px-3 py-2" aria-current="true">Eesti <span aria-hidden="true">✓</span></span></li>
+              <li><a class="block px-3 py-2 hover:bg-sand focus-visible:-outline-offset-2" href="#" lang="en">English</a></li>
+            </ul>
+          </details>
+          <a class="flex h-full items-center bg-brand px-3 text-white hover:bg-slate focus-visible:-outline-offset-4 sm:px-6" href="#kontakt">Kontakt</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="sisu">
+      <section class="site-container flex flex-col gap-9 pt-18 pb-16 md:gap-14 md:pt-28 md:pb-20 xl:min-h-[466px] xl:pt-[130px]">
+        <h1 class="text-hero font-semibold">Loome keskkondi<br>mis kestavad</h1>
+        <p class="max-w-[34rem] text-lead font-light">Ehitus, arendus ja tehnilised lahendused ühe usaldusväärse partneri käest.</p>
+      </section>
+
+      <section class="full-bleed grid md:min-h-[clamp(35rem,46.25vw,56rem)] md:grid-cols-[43%_1fr]" aria-label="Tegevusvaldkonnad">
+        <a id="ehitus" href="#" class="image-panel min-h-88 bg-slate p-gutter text-white hover:underline md:p-10">
+          <img src="./assets/home/construction.jpg" alt="" class="object-[50%_50%]" fetchpriority="high">
+          <h2 class="text-section">Ehitus</h2>
+        </a>
+        <a id="kinnisvaraarendus" href="#" class="grid text-white hover:underline md:grid-rows-[45fr_29fr]">
+          <div class="image-panel min-h-64 bg-slate p-gutter md:p-10 xl:px-12">
+            <img src="./assets/home/development.jpg" alt="">
+            <h2 class="text-section">Kinnisvaraarendus</h2>
+          </div>
+          <div class="min-h-36 bg-brand p-gutter md:p-10 xl:px-12 xl:py-14" aria-hidden="true">
+            <span class="font-display text-section">Kinnisvaraarendus</span>
+          </div>
+        </a>
+      </section>
+
+      <section class="site-container pt-8 pb-20 lg:pb-32" aria-labelledby="tutvustus">
+        <div class="grid gap-8 border-t border-ink pt-8 md:grid-cols-[43%_1fr] md:gap-0">
+          <h2 id="tutvustus" class="max-w-[18rem] text-section font-semibold">35 aastat siduvaid väärtusi</h2>
+          <div class="max-w-[41.5rem]">
+            <p class="mb-9 font-display text-story md:mb-14">Väärtustame häid koostöösuhteid ja tulevikulahendusi, mis muudavad inimeste elu paremaks.</p>
+            <div class="space-y-5 leading-relaxed">
+              <p>Oleme pika ajalooga uuendusmeelne ettevõte, kellel ehitusalast kogemust juba ligi 35 aastat. Meie aluspõhimõteteks on koostöö, partnerlus ja usaldus. Tegutseme peamiselt kahes valdkonnas – ehitus ja kinnisvaraarendus. Tegeleme hoonesiseste tehnosüsteemidega, ehitame ja hooldame tanklaid ning loome paremat elukeskkonda, arendades uusi korterelamuid.</p>
+              <p>Oleme panustanud mitmete suuremate ja väiksemate ehitusobjektide valmimisse. Tehtud tööde hulgast leiab elu- ja ärihooneid, linnakuid, kvartaleid, ühiskondlikke rajatisi, tootmishooneid, kaubanduskeskuseid, tanklaid ja teenindusjaamasid ning spaasid ja hotelle üle terve Eesti.</p>
+              <blockquote>
+                <p>Iga hea töötulemuse ja saavutuse taga on pikaajaline ja hästi koostoimiv meeskond. Paljud meie töötajad on olnud meiega juba enam kui 10 aastat. Toetame oma ettevõttes inimlikke väärtusi ja väärtustame inimest. Lähtume sellest nii suhtluses töötajatega kui ka meie partnerite ja klientidega.</p>
+                <footer class="mt-4">Janus Metsa</footer>
+              </blockquote>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="full-bleed grid md:grid-cols-[67.5%_1fr]" aria-label="SAMET arvudes">
+        <div class="relative min-h-86 bg-sand md:min-h-[clamp(37rem,56.25vw,65rem)]">
+          <img class="absolute inset-0 size-full object-cover object-[50%_25%]" src="./assets/home/people.jpg" alt="" loading="lazy">
+        </div>
+        <dl class="grid grid-cols-2 md:grid-cols-1 md:grid-rows-[5fr_4fr]">
+          <div class="bg-slate p-gutter text-white">
+            <dt class="font-display text-[clamp(3.5rem,5.5vw,5rem)] leading-none font-semibold">35</dt>
+            <dd class="mt-4 text-lead">aastat kogemust</dd>
+          </div>
+          <div class="bg-sand p-gutter text-slate">
+            <dt class="font-display text-[clamp(3.5rem,5.5vw,5rem)] leading-none font-semibold">465+</dt>
+            <dd class="mt-4 text-lead">edukat projekti</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="uudised" class="site-container pt-8 pb-20 lg:pb-36" aria-labelledby="uudiste-pealkiri">
+        <div class="border-t border-slate pt-6">
+          <p class="font-display font-semibold text-slate uppercase">Uudised</p>
+          <div class="mt-10 flex flex-wrap items-end justify-between gap-5 md:mt-16">
+            <h2 id="uudiste-pealkiri" class="max-w-[40rem] text-section font-semibold">Värsked lood ehitusest ja kinnisvaraarendusest</h2>
+            <a class="text-brand underline-offset-4 hover:underline" href="#">Kõik uudised <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="mt-9 grid gap-x-4 gap-y-12 md:mt-16 md:grid-cols-3 lg:grid-cols-[1.34fr_1fr_1fr]">
+          <article>
+            <img class="aspect-[1.45] w-full bg-sand object-cover" src="./assets/home/news.jpg" alt="" loading="lazy">
+            <div class="mt-6 md:mt-9">
+              <p class="mb-3 text-xs text-brand uppercase">Ettevõttest / <time datetime="2026-12-01">01.12.2026</time></p>
+              <h3 class="text-story font-semibold text-slate">
+                <a class="hover:underline" href="#">Pereettevõttest kinnisvaraarendajaks: SA.METi 35 aastat ja Maipargi plaanid <span class="text-brand" aria-hidden="true">↗</span></a>
+              </h3>
+            </div>
+          </article>
+          <article>
+            <img class="aspect-[1.45] w-full bg-sand object-cover lg:aspect-[1.25]" src="./assets/home/people.jpg" alt="" loading="lazy">
+            <div class="mt-6 md:mt-9">
+              <p class="mb-3 text-xs text-brand uppercase">Kinnisvaraarendus / <time datetime="2026-11-26">26.11.2026</time></p>
+              <h3 class="text-story font-semibold text-slate">
+                <a class="hover:underline" href="#">Pärnu endine bussipargi ala saab nime, mis ei unusta bussiparki <span class="text-brand" aria-hidden="true">↗</span></a>
+              </h3>
+            </div>
+          </article>
+          <article>
+            <img class="aspect-[1.45] w-full bg-sand object-cover lg:aspect-[1.25]" src="./assets/home/development.jpg" alt="" loading="lazy">
+            <div class="mt-6 md:mt-9">
+              <p class="mb-3 text-xs text-brand uppercase">Kinnisvaraarendus / <time datetime="2026-11-20">20.11.2026</time></p>
+              <h3 class="text-story font-semibold text-slate">
+                <a class="hover:underline" href="#">10 aastat uute kodude arendamist ja elukeskkondade loomist <span class="text-brand" aria-hidden="true">↗</span></a>
+              </h3>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="ettevottest" class="full-bleed image-panel about-panel grid min-h-[min(35rem,85svh)] items-center bg-slate py-20 text-white">
+        <img src="./assets/home/about.jpg" alt="" loading="lazy">
+        <div class="site-container">
+          <h2 class="text-banner font-semibold">Meie oleme SAMET</h2>
+          <p class="mt-6 max-w-[32.5rem] text-lg leading-relaxed">Ehitame ja arendame vastutustundlikult, et luua paremat elukeskkonda. Meie töö keskmes on inimesed, koostöö ja läbimõeldud lahendused.</p>
+          <a class="mt-6 inline-flex items-center gap-8 border border-white px-5 py-3 hover:bg-white hover:text-slate" href="#">Lähemalt meist <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer id="kontakt" class="full-bleed bg-brand text-white">
+      <div class="site-container pt-14 pb-7">
+        <div class="grid gap-9 md:grid-cols-2 lg:grid-cols-[1.65fr_1fr_0.8fr_1fr]">
+          <div>
+            <a class="inline-block" href="#avaleht" aria-label="SAMETi avaleht">
+              <img src="./assets/samet-logo-white.svg" alt="" width="187" height="45">
+            </a>
+            <p class="mt-6 font-display text-[1.75rem]">Parema elukeskkonna heaks.</p>
+          </div>
+          <nav aria-label="Tegevusvaldkonnad">
+            <ul class="space-y-3 [&_a:hover]:underline">
+              <li><a href="#ehitus">Ehitus</a></li>
+              <li><a href="#kinnisvaraarendus">Kinnisvaraarendus</a></li>
+              <li class="pt-2">
+                <ul class="space-y-1 text-white/85">
+                  <li>Peatöövõtt</li>
+                  <li>Tehnosüsteemid</li>
+                  <li>Tanklad</li>
+                  <li>Äripinnad</li>
+                </ul>
+              </li>
+            </ul>
+          </nav>
+          <nav aria-label="Ettevõte">
+            <ul class="space-y-3 [&_a:hover]:underline">
+              <li><a href="#ettevottest">Ettevõttest</a></li>
+              <li><a href="#">Projektid</a></li>
+              <li><a href="#">Meeskond</a></li>
+              <li><a href="#uudised">Uudised</a></li>
+            </ul>
+          </nav>
+          <div>
+            <p class="mb-3 font-medium">Võta meiega ühendust</p>
+            <address class="space-y-1 not-italic">
+              <p><a class="hover:underline" href="#">info@samet.ee</a></p>
+              <p><a class="hover:underline" href="#">+372 5665 6800</a></p>
+              <p>A. H. Tammsaare pst 10C-1<br>80015 Pärnu</p>
+            </address>
+          </div>
+        </div>
+        <p class="mt-14 border-t border-white/40 pt-6 text-sm">© SAMET</p>
+      </div>
+    </footer>
+  </body>
+</html>

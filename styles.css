@@ -1,0 +1,110 @@
+@import "@fontsource/blinker/latin-400.css";
+@import "@fontsource/blinker/latin-ext-400.css";
+@import "@fontsource/blinker/latin-600.css";
+@import "@fontsource/blinker/latin-ext-600.css";
+@import "@fontsource-variable/inter/wght.css";
+@import "tailwindcss" source(none);
+
+@source "./index.html";
+
+@theme {
+  --color-brand: #a3173e;
+  --color-slate: #323e48;
+  --color-sand: #f2ede6;
+  --color-ink: #17191b;
+  --color-muted: #59636b;
+
+  --font-sans: "Inter Variable", Arial, sans-serif;
+  --font-display: "Blinker", "Arial Narrow", sans-serif;
+  --text-hero: clamp(2.875rem, 5vw, 4.5rem);
+  --text-hero--line-height: 0.9;
+  --text-banner: clamp(2.5rem, 4vw, 3.5rem);
+  --text-banner--line-height: 1.05;
+  --text-section: clamp(2rem, 3vw, 2.5rem);
+  --text-section--line-height: 1.1;
+  --text-story: clamp(1.625rem, 2.5vw, 2rem);
+  --text-story--line-height: 1.1;
+  --text-lead: 1.25rem;
+  --text-lead--line-height: 1.4;
+
+  --container-site: 1600px;
+  --spacing-gutter: 24px;
+}
+
+@utility site-container {
+  width: 100%;
+  max-width: var(--container-site);
+  margin-inline: auto;
+  padding-inline: var(--spacing-gutter);
+}
+
+@utility full-bleed {
+  width: 100%;
+}
+
+@layer base {
+  body {
+    background: white;
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-display);
+  }
+
+  :focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+  }
+}
+
+@layer components {
+  .nav-link {
+    @apply flex items-center px-4 py-3 hover:underline lg:h-16 xl:px-6;
+  }
+
+  @media (width < 64rem) {
+    .site-nav {
+      position: absolute;
+      inset: 100% 0 auto;
+      z-index: 1;
+      display: none;
+      flex-direction: column;
+      padding: var(--spacing-gutter);
+      background: white;
+      box-shadow: 0 12px 24px #323e481a;
+    }
+
+    .site-nav[data-open] {
+      display: flex;
+    }
+  }
+
+  .image-panel {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+  }
+
+  .image-panel > img {
+    position: absolute;
+    z-index: -2;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .image-panel::before {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background: linear-gradient(180deg, #18232eaa, transparent 62%);
+    content: "";
+  }
+
+  .about-panel::before {
+    background: linear-gradient(90deg, #18232ee8, #18232e78);
+  }
+}
