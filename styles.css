@@ -16,7 +16,9 @@
 
   --font-sans: "Inter Variable", Arial, sans-serif;
   --font-display: "Blinker", "Arial Narrow", sans-serif;
-  --text-section: clamp(2rem, 3vw, 2.5rem);
+  --text-hero: clamp(2rem, 3vw, 2.5rem);
+  --text-hero--line-height: 1;
+  --text-section: 2rem;
   --text-section--line-height: 1;
   --text-story: clamp(1.5rem, 2vw, 1.875rem);
   --text-story--line-height: 1.15;
