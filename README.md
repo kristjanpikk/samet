@@ -37,7 +37,7 @@ The four service pages under Ehitus are confirmed for this redesign. Use the ini
 
 ## Working in code and Pencil
 
-- **Website prototype.** Run `npm ci` and `npm run dev` from the repository root, then open the URL Vite prints. The homepage lives in [index.html](index.html). Tailwind v4 defines the fonts, colors and type scale in [styles.css](styles.css). Use `site-container` for centered content with 24px gutters and a 1,600px maximum outer width. Use `full-bleed` for edge-to-edge sections and nest `site-container` inside them when text needs to align. Run `npm run build` to generate the static site in `dist/`.
+- **Website prototype.** Run `npm ci` and `npm run dev` from the repository root, then open the URL Vite prints. The homepage lives in [index.html](index.html). Tailwind v4 defines the fonts, colors and type scale in [styles.css](styles.css). Use `site-container` for centered content with 24px gutters and a 1,728px maximum outer width (1,680px of content). Use `full-bleed` for edge-to-edge sections and nest `site-container` inside them when text needs to align. Run `npm run build` to generate the static site in `dist/`.
 - **Architecture and content.** Use the [clickable sitemap](https://kristjanpikk.github.io/samet/) to review the hierarchy and each page’s proposed content. For a local preview, run the Vite dev server and open `/sitemap/`. Edit the page tree and outlines in [sitemap/prototype.js](sitemap/prototype.js). Changes to the sitemap folder pushed to main are published through GitHub Pages.
 - **Visual design.** Open the local project-root file `SAMET.pen` in Pencil. The landing page design is in the `Home` frame. Pencil and the code prototype can evolve in parallel. When a navigation decision changes in either, carry it into the other and update the tree above. The Pencil file is kept locally.
 
@@ -52,7 +52,7 @@ The logo SVG was exported from the header of the `Home` frame in `SAMET.pen`. [S
 ### Typography
 
 - **Titles** use Blinker Regular (400) and SemiBold (600). [Blinker on Google Fonts](https://fonts.google.com/specimen/Blinker?preview.script=Latn)
-- **Body copy** uses Inter for now.
+- **Body copy and navigation** use Manrope. [Manrope on Google Fonts](https://fonts.google.com/specimen/Manrope)
 
 ### Colors
 

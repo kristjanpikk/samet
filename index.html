@@ -5,34 +5,35 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Ehitus, arendus ja tehnilised lahendused ühe usaldusväärse partneri käest.">
     <title>SAMET — Loome keskkondi, mis kestavad</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap">
     <link rel="stylesheet" href="./styles.css">
     <script type="module" src="./main.js"></script>
   </head>
   <body id="avaleht">
     <a class="sr-only focus:not-sr-only focus:absolute focus:z-10 focus:bg-white focus:p-4" href="#sisu">Liigu sisu juurde</a>
 
-    <header class="relative">
-      <div class="full-bleed flex h-16 items-center gap-2 pl-gutter sm:gap-6 xl:gap-[clamp(2rem,5.25vw,5.25rem)]">
+    <header class="relative bg-white text-black">
+      <div class="full-bleed flex h-16 items-center gap-2 pl-gutter text-[0.9375rem]/5 font-medium lg:gap-0">
         <a class="shrink-0" href="#avaleht" aria-label="SAMETi avaleht">
-          <img class="w-[110px] sm:w-[132px]" src="./assets/samet-logo.svg" alt="" width="132" height="32">
+          <img class="w-24 min-[360px]:w-[110px] sm:w-[132px]" src="./assets/samet-logo.svg" alt="" width="132" height="32">
         </a>
-        <nav id="site-nav" class="site-nav items-stretch gap-px text-[0.9375rem] lg:flex lg:items-center" aria-label="Peamenüü">
-          <a class="nav-link bg-sand font-medium" href="#ehitus">Ehitus</a>
-          <a class="nav-link bg-sand font-medium" href="#kinnisvaraarendus">Kinnisvaraarendus</a>
+        <nav id="site-nav" class="site-nav items-stretch lg:ml-auto lg:flex lg:items-center" aria-label="Peamenüü">
+          <a class="nav-link lg:mr-px" href="#ehitus">Ehitus</a>
+          <a class="nav-link" href="#kinnisvaraarendus">Kinnisvaraarendus</a>
           <a class="nav-link" href="#">Projektid</a>
-          <span class="hidden h-4 w-px bg-ink/45 lg:block" aria-hidden="true"></span>
           <a class="nav-link" href="./sitemap/index.html#/ettevottest">Ettevõttest</a>
-          <span class="hidden h-4 w-px bg-ink/45 lg:block" aria-hidden="true"></span>
           <a class="nav-link" href="#">Meeskond</a>
         </nav>
-        <div class="ml-auto flex h-full shrink-0 items-center gap-1 text-[0.9375rem] font-medium sm:gap-3 lg:gap-px">
+        <div class="ml-auto flex h-full shrink-0 items-center gap-1 sm:gap-3 lg:ml-0 lg:gap-0">
           <button type="button" class="cursor-pointer py-3 hover:bg-brand hover:text-white lg:hidden" id="menu-button" aria-expanded="false" aria-controls="site-nav">Menüü</button>
           <details id="language-switcher" class="group relative h-full">
-            <summary class="flex h-full min-w-10 cursor-pointer list-none items-center justify-center gap-1 px-1 hover:bg-brand hover:text-white focus-visible:-outline-offset-4 group-open:not-hover:bg-sand sm:gap-2 sm:px-4 [&::-webkit-details-marker]:hidden" aria-label="Vali keel. Praegu eesti keel">
+            <summary class="flex h-full min-w-10 cursor-pointer list-none items-center justify-center gap-1 px-1 hover:bg-brand hover:text-white focus-visible:-outline-offset-4 group-open:not-hover:bg-sand sm:gap-2.5 sm:px-6 [&::-webkit-details-marker]:hidden" aria-label="Vali keel. Praegu eesti keel">
               <svg class="hidden sm:block" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                <circle cx="12" cy="12" r="9"/>
-                <ellipse cx="12" cy="12" rx="4" ry="9"/>
-                <path d="M3 12h18"/>
+                <circle cx="12" cy="12" r="10"/>
+                <ellipse cx="12" cy="12" rx="4" ry="10"/>
+                <path d="M3 9h18M3 15h18"/>
               </svg>
               ET
             </summary>
@@ -59,7 +60,7 @@
         <div class="service-intro text-white">
           <div class="site-container">
             <h1 id="service-intro-title" class="text-hero font-semibold">Loome keskkondi<br>mis kestavad</h1>
-            <p class="mt-6 max-w-[42rem] text-lead font-light">Ehitus, arendus ja tehnilised lahendused ühe usaldusväärse partneri käest.</p>
+            <p class="mt-6 max-w-[42rem] text-lead">Ehitus, arendus ja tehnilised lahendused ühe usaldusväärse partneri käest.</p>
           </div>
         </div>
       </section>
@@ -67,7 +68,7 @@
       <section class="split-feature site-container" aria-labelledby="home-intro-title">
         <div class="split-feature-copy">
           <h2 id="home-intro-title" class="split-feature-title text-section font-semibold">SA.MET – 35 aastat siduvaid väärtusi</h2>
-          <p class="split-feature-lead">Tegeleme hoonesiseste tehnosüsteemidega, ehitame ja hooldame tanklaid ning loome paremat elukeskkonda, arendades uusi korterelamuid.</p>
+          <p class="text-body">Tegeleme hoonesiseste tehnosüsteemidega, ehitame ja hooldame tanklaid ning loome paremat elukeskkonda, arendades uusi korterelamuid.</p>
           <a class="editorial-link" href="./sitemap/index.html#/ettevottest">Loe lähemalt</a>
         </div>
         <img class="split-feature-image" src="./assets/home/intro.jpg" alt="" width="1600" height="1202" loading="lazy">
@@ -76,22 +77,22 @@
       <section class="bg-sand" aria-labelledby="editorial-title">
         <div class="editorial site-container">
           <h2 id="editorial-title" class="editorial-title text-section font-semibold">Pikaajaline koostöö sünnib usaldusest</h2>
-          <div class="editorial-copy">
-            <p class="font-display text-editorial-lead">Ehitusettevõtjana on meie vastutus mõelda ka inimestele, kes hooneid kasutavad</p>
-            <div class="editorial-body text-body">
+          <div class="editorial-copy text-body">
+            <div class="space-y-[1lh]">
+              <p>Ehitusettevõtjana on meie vastutus mõelda ka inimestele, kes hooneid kasutavad</p>
               <p>Paneme igapäevaselt rõhku oma tegevusest tulenevate kahjulike keskkonnamõjude vähendamisele. Investeerime energiasäästu ja kaasaegsetesse energialahendustesse. Tähtsustame vastutustundlikku käitumist ehituse alal ja panustame ühiskondlikesse tegevustesse laiemalt.</p>
-              <div>
-                <p>Aastate jooksul oleme toetanud mitmeid spordi- ja rahvaüritusi nagu Jüri Jaansoni Kahe Silla Jooks, Pärnu Suupilli Festival, Rõõmsate Laste Festival, Tõrva Loits, Vapruse Jalgpalliklubi jne.</p>
-                <a class="editorial-link mt-4" href="./sitemap/index.html#/ettevottest">Loe lähemalt</a>
-              </div>
+            </div>
+            <div>
+              <p>Aastate jooksul oleme toetanud mitmeid spordi- ja rahvaüritusi nagu Jüri Jaansoni Kahe Silla Jooks, Pärnu Suupilli Festival, Rõõmsate Laste Festival, Tõrva Loits, Vapruse Jalgpalliklubi jne.</p>
+              <a class="editorial-link mt-6" href="./sitemap/index.html#/ettevottest">Loe lähemalt</a>
             </div>
           </div>
           <img class="editorial-image" src="./assets/home/editorial.jpg" alt="" loading="lazy">
           <figure class="editorial-quote text-body">
             <blockquote>
-              <p>Iga hea töötulemuse ja saavutuse taga on pikaajaline ja hästi koostoimiv meeskond. Paljud meie töötajad on olnud meiega juba enam kui 10 aastat. Toetame oma ettevõttes inimlikke väärtusi ja väärtustame inimest. Lähtume sellest nii suhtluses töötajatega kui ka meie partnerite ja klientidega.</p>
+              <p>„Iga hea töötulemuse ja saavutuse taga on pikaajaline ja hästi koostoimiv meeskond. Paljud meie töötajad on olnud meiega juba enam kui 10 aastat. Toetame oma ettevõttes inimlikke väärtusi ja väärtustame inimest. Lähtume sellest nii suhtluses töötajatega kui ka meie partnerite ja klientidega.“</p>
             </blockquote>
-            <figcaption class="mt-4 text-base font-semibold">Janus Metsa</figcaption>
+            <figcaption class="mt-6 font-semibold">Janus Metsa</figcaption>
           </figure>
         </div>
       </section>
@@ -99,7 +100,7 @@
       <section id="uudised" class="bg-white pt-12 pb-20 lg:pt-[6.125rem] lg:pb-36" aria-labelledby="uudiste-pealkiri">
         <div class="site-container">
           <div class="flex flex-wrap items-end justify-between gap-5">
-            <h2 id="uudiste-pealkiri" class="max-w-[27.3125rem] text-section font-semibold">Värsked lood ehitusest ja kinnisvaraarendusest</h2>
+            <h2 id="uudiste-pealkiri" class="max-w-[clamp(27.3125rem,39vw,39rem)] text-section font-semibold">Värsked lood ehitusest ja kinnisvaraarendusest</h2>
             <div class="flex flex-wrap items-center gap-x-6 gap-y-3">
               <a class="text-brand underline-offset-4 hover:underline" href="#">Kõik uudised</a>
               <div id="news-controls" class="news-controls" role="group" aria-label="Uudiste sirvimine" hidden>

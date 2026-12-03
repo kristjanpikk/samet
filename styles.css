@@ -2,7 +2,6 @@
 @import "@fontsource/blinker/latin-ext-400.css";
 @import "@fontsource/blinker/latin-600.css";
 @import "@fontsource/blinker/latin-ext-600.css";
-@import "@fontsource-variable/inter/wght.css";
 @import "tailwindcss" source(none);
 
 @source "./index.html";
@@ -14,22 +13,22 @@
   --color-ink: #17191b;
   --color-muted: #59636b;
 
-  --font-sans: "Inter Variable", Arial, sans-serif;
+  --font-sans: "Manrope", Arial, sans-serif;
   --font-display: "Blinker", "Arial Narrow", sans-serif;
-  --text-hero: clamp(2rem, 3vw, 2.5rem);
+  --text-hero: clamp(2rem, 1rem + 1.75vw, 2.75rem);
   --text-hero--line-height: 1;
-  --text-section: 2rem;
+  --text-section: clamp(2rem, 1.175rem + 1.25vw, 2.375rem);
   --text-section--line-height: 1;
   --text-story: clamp(1.5rem, 2vw, 1.875rem);
   --text-story--line-height: 1.15;
-  --text-editorial-lead: clamp(1.25rem, 2vw, 1.5rem);
-  --text-editorial-lead--line-height: 1.2;
   --text-lead: 1.125rem;
-  --text-lead--line-height: 1.45;
-  --text-body: 0.9375rem;
+  --text-lead--line-height: 1.4;
+  --text-lead--letter-spacing: 0.1px;
+  --text-body: clamp(0.9375rem, 0.8rem + 0.2vw, 1rem);
   --text-body--line-height: 1.4;
+  --text-body--letter-spacing: 0.1px;
 
-  --container-site: 1600px;
+  --container-site: 1728px;
   --spacing-gutter: 24px;
 }
 
@@ -45,7 +44,7 @@
 }
 
 @utility nav-link {
-  @apply flex items-center px-4 py-3 hover:bg-brand hover:text-white lg:h-16 xl:px-6;
+  @apply flex items-center px-4 py-3 hover:bg-brand hover:text-white lg:h-16 lg:px-6;
 }
 
 @layer base {
@@ -171,23 +170,20 @@
     display: grid;
     justify-items: start;
     gap: clamp(1.25rem, 3vw, 2.5rem);
-    max-width: 25.25rem;
+    max-width: clamp(22.5rem, 28vw, 27rem);
   }
 
   .split-feature-title,
   .editorial-title {
-    max-width: 21.25rem;
-  }
-
-  .split-feature-lead {
-    line-height: 1.5;
-    letter-spacing: 0.0125rem;
+    max-width: clamp(21.25rem, 30vw, 30rem);
   }
 
   .editorial-link {
     display: inline-block;
     color: var(--color-brand);
-    font: 600 1.125rem / 1.45 var(--font-display);
+    @apply text-[0.9375rem] font-semibold;
+    line-height: var(--text-body--line-height);
+    letter-spacing: var(--text-body--letter-spacing);
   }
 
   .editorial-link:hover {
@@ -197,7 +193,8 @@
 
   .split-feature-image {
     width: 100%;
-    aspect-ratio: 4 / 3;
+    max-height: 800px;
+    aspect-ratio: 981 / 800;
     object-fit: cover;
   }
 
@@ -230,10 +227,9 @@
     padding-block: clamp(1.5rem, 3vw, 2.5rem);
   }
 
-  .editorial-body {
+  .editorial-copy {
     display: grid;
-    gap: 1.25rem;
-    margin-top: clamp(1.25rem, 3vw, 2.5rem);
+    gap: 1.5rem;
   }
 
   .editorial-image {
@@ -243,14 +239,22 @@
   }
 
   .editorial-quote {
-    max-width: 22.5rem;
+    max-width: clamp(22.5rem, 28vw, 27rem);
+  }
+
+  .editorial-quote::before {
+    display: block;
+    width: 2rem;
+    height: 2px;
+    margin-bottom: 1rem;
+    background: var(--color-brand);
+    content: "";
   }
 
   @media (width >= 60rem) {
     .editorial {
       grid-template-areas:
-        "title ."
-        ". copy"
+        "title copy"
         "quote image";
       grid-template-columns: repeat(2, minmax(0, 1fr));
       row-gap: 0;
@@ -258,9 +262,8 @@
 
     .editorial-title { grid-area: title; }
 
-    .editorial-copy { grid-area: copy; }
-
-    .editorial-body {
+    .editorial-copy {
+      grid-area: copy;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: clamp(1.25rem, 2vw, 2rem);
     }
