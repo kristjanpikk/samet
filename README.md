@@ -38,10 +38,10 @@ The four service pages under Ehitus are confirmed for this redesign. Use the ini
 ## Working in code and Pencil
 
 - **Website prototype.** Run `npm ci` and `npm run dev` from the repository root, then open the URL Vite prints. The homepage lives in [index.html](index.html). Tailwind v4 defines the fonts, colors and type scale in [styles.css](styles.css). Use `site-container` for centered content with 24px gutters and a 1,600px maximum outer width. Use `full-bleed` for edge-to-edge sections and nest `site-container` inside them when text needs to align. Run `npm run build` to generate the static site in `dist/`.
-- **Architecture and content.** Use the [clickable sitemap](https://kristjanpikk.github.io/samet/) to review the hierarchy and each page’s proposed content. For a local preview, open [sitemap/index.html](sitemap/index.html) in a browser. Edit the page tree and outlines in [sitemap/prototype.js](sitemap/prototype.js). Changes to the sitemap folder pushed to main are published through GitHub Pages.
+- **Architecture and content.** Use the [clickable sitemap](https://kristjanpikk.github.io/samet/) to review the hierarchy and each page’s proposed content. For a local preview, run the Vite dev server and open `/sitemap/`. Edit the page tree and outlines in [sitemap/prototype.js](sitemap/prototype.js). Changes to the sitemap folder pushed to main are published through GitHub Pages.
 - **Visual design.** Open the local project-root file `SAMET.pen` in Pencil. The landing page design is in the `Home` frame. Pencil and the code prototype can evolve in parallel. When a navigation decision changes in either, carry it into the other and update the tree above. The Pencil file is kept locally.
 
-The prototype uses the Home frame’s imagery, with locally hosted copies in [assets/home](assets/home). News photos are illustrative. Page links use `#` placeholders until their local routes are ready. The news titles, metrics and footer contact details come from the [current SAMET site](https://samet.ee/).
+The prototype uses the Home frame’s imagery, with locally hosted copies in [assets/home](assets/home). News photos are illustrative. Footer links open homepage sections or clickable sitemap outlines while the dedicated pages are in development. The privacy policy outline marks where the approved text will go. The news titles, metrics and footer contact details come from the [current SAMET site](https://samet.ee/).
 
 ## Brand
 

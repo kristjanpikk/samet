@@ -39,21 +39,7 @@ document.addEventListener('keydown', (event) => {
 
 desktop.addEventListener('change', () => setMenuOpen(false));
 
-const constructionVideo = document.querySelector('#ehitus-video');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-
-function updateConstructionPlayback() {
-  if (reducedMotion.matches) {
-    constructionVideo.pause();
-    return;
-  }
-
-  // The poster stays visible if the browser blocks autoplay.
-  constructionVideo.play().catch(() => {});
-}
-
-reducedMotion.addEventListener('change', updateConstructionPlayback);
-updateConstructionPlayback();
 
 const newsTrack = document.querySelector('#news-track');
 const newsControls = document.querySelector('#news-controls');

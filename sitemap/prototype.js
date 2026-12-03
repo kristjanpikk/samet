@@ -2,7 +2,11 @@ const route = path => path ? `#/${path}` : '#/';
 const link = (title, path, current = '') =>
   `<a href="${route(path)}"${current ? ` aria-current="${current}"` : ''}>${title}</a>`;
 
-const footer = { title: 'Jalus', path: 'jalus', blocks: ['Lingid', 'Põhikontaktid'] };
+const privacy = { title: 'Privaatsuspoliitika', path: 'privaatsuspoliitika', blocks: ['Privaatsuspoliitika tekst lisatakse enne veebilehe avaldamist.'] };
+const footer = {
+  title: 'Jalus', path: 'jalus',
+  blocks: ['Lehelingid', 'Pärnu ja Tallinna aadressid, telefon ja e-post', 'Registrikood ja KMKR', link(privacy.title, privacy.path)],
+};
 const serviceOutline = [
   'Sissejuhatus',
   'Sisu ja kirjeldus (täpsemad plokid võiks täpsustada)',
@@ -54,12 +58,12 @@ const outline = document.querySelector('#outline');
 
 function render(moveFocus = false) {
   const [sectionPath, childPath] = location.hash.slice(2).split('/');
-  const section = [...pages, footer].find(page => page.path === sectionPath) ?? home;
+  const section = [...pages, footer, privacy].find(page => page.path === sectionPath) ?? home;
   const child = section.children?.find(page => page.path === childPath);
   const current = child ?? section;
 
   const tree = document.querySelector('#tree');
-  tree.querySelector('ul').innerHTML = [home, ...pages].map(page => {
+  tree.querySelector('ul').innerHTML = [home, ...pages, privacy].map(page => {
     const children = page.children?.map(item =>
       `<li>${link(item.title, `${page.path}/${item.path}`, item === current ? 'page' : '')}</li>`).join('');
     return `<li>${link(page.title, page.path, page === current ? 'page' : '')}${children ? `<ul>${children}</ul>` : ''}</li>`;

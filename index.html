@@ -47,32 +47,23 @@
     </header>
 
     <main id="sisu">
-      <section class="site-container flex flex-col gap-9 pt-18 pb-16 md:gap-14 md:pt-28 md:pb-20 xl:min-h-[466px] xl:pt-[130px]">
-        <h1 class="text-hero font-semibold">Loome keskkondi<br>mis kestavad</h1>
-        <p class="max-w-[34rem] text-lead font-light">Ehitus, arendus ja tehnilised lahendused ühe usaldusväärse partneri käest.</p>
-      </section>
-
-      <section class="full-bleed grid md:min-h-[clamp(35rem,46.25vw,56rem)] md:grid-cols-[43%_1fr]" aria-label="Tegevusvaldkonnad">
-        <a id="ehitus" href="#" class="image-panel min-h-88 bg-slate p-gutter text-white hover:underline md:p-10">
-          <video id="ehitus-video" src="./assets/home/construction-loop.mp4" poster="./assets/home/construction.jpg" preload="none" muted loop playsinline aria-hidden="true"></video>
+      <section class="service-panels full-bleed grid md:grid-cols-2" aria-label="Tegevusvaldkonnad">
+        <a id="ehitus" href="#" class="image-panel service-panel bg-slate p-gutter text-white focus-visible:-outline-offset-4 md:p-10">
+          <img src="./assets/home/construction.jpg" alt="">
           <h2 class="text-section">Ehitus</h2>
         </a>
-        <div class="grid text-white md:grid-rows-[45fr_29fr]">
-          <a id="kinnisvaraarendus" href="#" class="image-panel block min-h-64 bg-slate p-gutter hover:underline md:p-10 xl:px-12">
-            <img src="./assets/home/development.jpg" alt="">
-            <h2 class="text-section">Kinnisvaraarendus</h2>
-          </a>
-          <ul class="grid grid-cols-2" aria-label="SAMET arvudes">
-            <li class="bg-brand p-gutter xl:px-[2.375rem] xl:pt-8">
-              <span class="block font-display text-[clamp(3.5rem,5vw,5rem)] leading-none font-semibold">465+</span>
-              <span class="mt-4 block sm:text-lead">edukat projekti</span>
-            </li>
-            <li class="bg-slate p-gutter xl:px-[2.375rem] xl:pt-8">
-              <span class="block font-display text-[clamp(3.5rem,5vw,5rem)] leading-none font-semibold">300+</span>
-              <span class="mt-4 block sm:text-lead">uut kodu</span>
-            </li>
-          </ul>
+        <a id="kinnisvaraarendus" href="#" class="image-panel service-panel bg-slate p-gutter text-white focus-visible:-outline-offset-4 md:p-10">
+          <img src="./assets/home/home2-development.jpg" alt="">
+          <h2 class="text-section">Kinnisvaraarendus</h2>
+        </a>
+      </section>
+
+      <section class="split-feature site-container" aria-labelledby="home-intro-title">
+        <div class="split-feature-copy">
+          <h1 id="home-intro-title" class="split-feature-title font-semibold">Loome keskkondi mis kestavad</h1>
+          <p class="split-feature-lead">Ehitus, arendus ja tehnilised lahendused ühe usaldusväärse partneri käest.</p>
         </div>
+        <img class="split-feature-image" src="./assets/home/intro.jpg" alt="" width="1600" height="1202" loading="lazy">
       </section>
 
       <section class="site-container pt-8 pb-20 lg:pb-32" aria-labelledby="tutvustus">
@@ -90,22 +81,6 @@
             </div>
           </div>
         </div>
-      </section>
-
-      <section class="full-bleed grid md:grid-cols-[67.5%_1fr]" aria-label="SAMET arvudes">
-        <div class="relative min-h-86 bg-sand md:min-h-[clamp(37rem,56.25vw,65rem)]">
-          <img class="absolute inset-0 size-full object-cover object-[50%_25%]" src="./assets/home/people.jpg" alt="" loading="lazy">
-        </div>
-        <dl class="grid grid-cols-2 md:grid-cols-1 md:grid-rows-[5fr_4fr]">
-          <div class="bg-slate p-gutter text-white">
-            <dt class="font-display text-[clamp(3.5rem,5.5vw,5rem)] leading-none font-semibold">35</dt>
-            <dd class="mt-4 text-lead">aastat kogemust</dd>
-          </div>
-          <div class="bg-sand p-gutter text-slate">
-            <dt class="font-display text-[clamp(3.5rem,5.5vw,5rem)] leading-none font-semibold">465+</dt>
-            <dd class="mt-4 text-lead">edukat projekti</dd>
-          </div>
-        </dl>
       </section>
 
       <section id="uudised" class="pt-8 pb-20 lg:pb-36" aria-labelledby="uudiste-pealkiri">
@@ -215,47 +190,64 @@
       </section>
     </main>
 
-    <footer id="kontakt" class="full-bleed bg-brand text-white">
-      <div class="site-container pt-14 pb-7">
-        <div class="grid gap-9 md:grid-cols-2 lg:grid-cols-[1.65fr_1fr_0.8fr_1fr]">
-          <div>
-            <a class="inline-block" href="#avaleht" aria-label="SAMETi avaleht">
-              <img src="./assets/samet-logo-white.svg" alt="" width="187" height="45">
-            </a>
-            <p class="mt-6 font-display text-[1.75rem]">Parema elukeskkonna heaks.</p>
-          </div>
-          <nav aria-label="Tegevusvaldkonnad">
-            <ul class="space-y-3 [&_a:hover]:underline">
-              <li><a href="#ehitus">Ehitus</a></li>
-              <li><a href="#kinnisvaraarendus">Kinnisvaraarendus</a></li>
-              <li class="pt-2">
-                <ul class="space-y-1 text-white/85">
-                  <li>Peatöövõtt</li>
-                  <li>Tehnosüsteemid</li>
-                  <li>Tanklad</li>
-                  <li>Äripinnad</li>
-                </ul>
-              </li>
-            </ul>
-          </nav>
-          <nav aria-label="Ettevõte">
-            <ul class="space-y-3 [&_a:hover]:underline">
-              <li><a href="#ettevottest">Ettevõttest</a></li>
-              <li><a href="#">Projektid</a></li>
-              <li><a href="#">Meeskond</a></li>
-              <li><a href="#uudised">Uudised</a></li>
-            </ul>
-          </nav>
-          <div>
-            <p class="mb-3 font-medium">Võta meiega ühendust</p>
-            <address class="space-y-1 not-italic">
-              <p><a class="hover:underline" href="#">info@samet.ee</a></p>
-              <p><a class="hover:underline" href="#">+372 5665 6800</a></p>
-              <p>A. H. Tammsaare pst 10C-1<br>80015 Pärnu</p>
-            </address>
-          </div>
+    <footer id="kontakt" class="site-footer full-bleed bg-brand text-white">
+      <div class="site-container">
+        <div class="footer-masthead">
+          <a class="shrink-0" href="#avaleht" aria-label="SAMETi avaleht">
+            <img class="h-auto w-[164px] md:w-[212px]" src="./assets/samet-logo-white.svg" alt="" width="212" height="51">
+          </a>
+          <address class="footer-direct not-italic">
+            <a class="footer-email" href="mailto:info@samet.ee">info@samet.ee <span aria-hidden="true">↗</span></a>
+            <a class="footer-phone" href="tel:+37256656800">+372 5665 6800</a>
+          </address>
         </div>
-        <p class="mt-14 border-t border-white/40 pt-6 text-sm">© SAMET</p>
+
+        <div class="footer-main">
+          <nav class="footer-columns" aria-label="Jaluse menüü">
+            <div>
+              <h2 class="footer-heading">Valdkonnad</h2>
+              <ul>
+                <li><a href="#ehitus">Ehitus</a></li>
+                <li class="footer-service"><a href="./sitemap/index.html#/ehitus/peatoovott">Peatöövõtt</a></li>
+                <li class="footer-service"><a href="./sitemap/index.html#/ehitus/tehnosusteemid">Tehnosüsteemid</a></li>
+                <li class="footer-service"><a href="./sitemap/index.html#/ehitus/tanklad">Tanklad</a></li>
+                <li class="footer-service"><a href="./sitemap/index.html#/ehitus/aripinnad">Äripinnad</a></li>
+                <li><a href="#kinnisvaraarendus">Kinnisvaraarendus</a></li>
+                <li><a href="./sitemap/index.html#/projektid">Projektid</a></li>
+              </ul>
+            </div>
+            <div>
+              <h2 class="footer-heading">Ettevõte</h2>
+              <ul>
+                <li><a href="#ettevottest">Ettevõttest</a></li>
+                <li><a href="./sitemap/index.html#/meeskond">Meeskond</a></li>
+                <li><a href="#uudised">Uudised</a></li>
+                <li><a href="./sitemap/index.html#/ettevottest/too-sametis">Töö SAMETis</a></li>
+                <li><a href="#kontakt">Kontakt</a></li>
+              </ul>
+            </div>
+          </nav>
+
+          <section aria-labelledby="footer-contact-title">
+            <h2 id="footer-contact-title" class="footer-heading">Kontaktid</h2>
+            <address class="footer-offices not-italic">
+              <div>
+                <h3 class="footer-city">Pärnu</h3>
+                <p class="mt-1 text-white/85">A. H. Tammsaare pst 10C-1<br>80015 Pärnu</p>
+              </div>
+              <div>
+                <h3 class="footer-city">Tallinn</h3>
+                <p class="mt-1 text-white/85">Peterburi mnt 90F<br>11415 Tallinn</p>
+              </div>
+            </address>
+          </section>
+        </div>
+
+        <div class="footer-legal">
+          <p>Registrikood 10321395 <span>KMKR EE100493054</span></p>
+          <a href="./sitemap/index.html#/privaatsuspoliitika">Privaatsuspoliitika</a>
+          <a class="footer-top" href="#avaleht">Üles <span aria-hidden="true">↑</span></a>
+        </div>
       </div>
     </footer>
   </body>
