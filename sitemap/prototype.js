@@ -186,7 +186,7 @@ function render(moveFocus = false) {
   heading.textContent = current.title;
   const blocks = [...current.blocks];
   if (current !== footer) {
-    if (section.path !== 'ettevottest' || child) blocks.push(video);
+    if (section !== home && (section.path !== 'ettevottest' || child)) blocks.push(video);
     blocks.push(link(footer.title, footer.path));
   }
   outline.innerHTML = blocks.map(block => `<li>${block}</li>`).join('');
