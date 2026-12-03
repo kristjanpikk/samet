@@ -45,6 +45,8 @@ The prototype uses the Home frame’s imagery, with locally hosted copies in [as
 
 ## Brand
 
+Keep link labels free of arrow icons and arrow characters in the prototype and Pencil designs.
+
 The logo SVG was exported from the header of the `Home` frame in `SAMET.pen`. [SAMET logo](assets/samet-logo.svg)
 
 ### Typography

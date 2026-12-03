@@ -104,27 +104,36 @@
     content: "";
   }
 
-  .about-panel::before {
-    background: linear-gradient(90deg, #18232ee8, #18232e78);
-  }
-
   .service-panels {
+    position: relative;
     min-height: calc(100svh - 4rem);
     grid-auto-rows: 1fr;
   }
 
   .service-panel {
     display: flex;
-    align-items: flex-end;
-    min-height: 15rem;
+    align-items: flex-start;
+    min-height: 20rem;
   }
 
   .service-panel::before {
-    background: linear-gradient(0deg, #18232ed9, transparent 62%);
+    background: linear-gradient(180deg, #0009, transparent 52%);
   }
 
   .service-panel h2 {
     overflow-wrap: anywhere;
+  }
+
+  .service-panel:focus-visible {
+    z-index: 1;
+  }
+
+  .service-intro {
+    position: absolute;
+    inset: auto 0 0;
+    pointer-events: none;
+    padding-block: clamp(3rem, 7.5vw, 7.5rem) clamp(1.5rem, 2.5vw, 2.5rem);
+    background: linear-gradient(to top, #000b, #0007 60%, transparent);
   }
 
   @media (prefers-reduced-motion: no-preference) {
@@ -348,13 +357,8 @@
   .footer-email {
     display: inline-flex;
     align-items: center;
-    gap: 0.45em;
     min-height: 2.75rem;
     font: 400 clamp(2rem, 3.2vw, 3.25rem) / 1 var(--font-display);
-  }
-
-  .footer-email span {
-    font-size: 0.55em;
   }
 
   .footer-phone {
