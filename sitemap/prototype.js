@@ -13,7 +13,6 @@ const footer = {
     link(privacy.title, privacy.path),
   ],
 };
-const video = 'Valikuline videopaan, mille saab lisada sobivasse kohta';
 const contactForm = 'Kontaktivorm';
 const partners = 'Ehitustööde partnerite logod (ühine plokk Ehituse ja Ettevõttest lehel)';
 const newsPath = 'ettevottest/uudised';
@@ -184,11 +183,7 @@ function render(moveFocus = false) {
     `<span aria-current="page">${current.title}</span>`,
   ].join('<span aria-hidden="true">/</span>');
   heading.textContent = current.title;
-  const blocks = [...current.blocks];
-  if (current !== footer) {
-    if (section !== home && (section.path !== 'ettevottest' || child)) blocks.push(video);
-    blocks.push(link(footer.title, footer.path));
-  }
+  const blocks = current === footer ? footer.blocks : [...current.blocks, link(footer.title, footer.path)];
   outline.innerHTML = blocks.map(block => `<li>${block}</li>`).join('');
   document.title = `${current.title} · SAMETi veebilehe struktuur`;
 
